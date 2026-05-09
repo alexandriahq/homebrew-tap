@@ -1,15 +1,15 @@
 class AmbientDaemon < Formula
   desc "Ambient local capture and process-mining runtime"
-  homepage "https://github.com/raphaelmosaic/alexandria-vlm-mono"
-  version "0.1.1"
+  homepage "https://github.com/alexandriahq/ambient"
+  version "0.1.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/raphaelmosaic/alexandria-vlm-mono/releases/download/v0.1.1/ambient-daemon-aarch64-apple-darwin.tar.xz"
-      sha256 "4ebb36d3cdeae1707d2fc7e8c9e2c933c1addd451f62c3988ad819e5ded4bcee"
+      url "https://github.com/alexandriahq/ambient/releases/download/v0.1.2/ambient-daemon-aarch64-apple-darwin.tar.xz"
+      sha256 "619ab1d5f505384aacd2f3ddbd177c707ddce93d6d3af780c0f3c71a69a77bd8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/raphaelmosaic/alexandria-vlm-mono/releases/download/v0.1.1/ambient-daemon-x86_64-apple-darwin.tar.xz"
-      sha256 "349548b368491b22d2762a4de4516998a8250353ebff1292de756dc64fdc937f"
+      url "https://github.com/alexandriahq/ambient/releases/download/v0.1.2/ambient-daemon-x86_64-apple-darwin.tar.xz"
+      sha256 "1aa7ffea2fc1dbb709d5832cff25444ef9c992ce8ee33f9564a9669997b488c6"
     end
   end
   license "UNLICENSED"
