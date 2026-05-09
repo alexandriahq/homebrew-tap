@@ -1,15 +1,15 @@
 class Ambient < Formula
   desc "Ambient local capture and process-mining runtime"
-  homepage "https://github.com/raphaelmosaic/alexandria-vlm-mono"
-  version "0.1.1"
+  homepage "https://github.com/alexandriahq/ambient"
+  version "0.1.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/raphaelmosaic/alexandria-vlm-mono/releases/download/v0.1.1/ambient-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "babb63540d7bebba76b9cb7146581ac23124fe5bf06637a2c7c9051b2630c5af"
+      url "https://github.com/alexandriahq/ambient/releases/download/v0.1.2/ambient-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "54e76d44944055e9ff3e8569083f1df4fecc55f65e3c2e452b1d657b24171e94"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/raphaelmosaic/alexandria-vlm-mono/releases/download/v0.1.1/ambient-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "5eb433b6c16fb3d32e22b785e810dc433a03db5d0e7651896cff976a9d0ab1f2"
+      url "https://github.com/alexandriahq/ambient/releases/download/v0.1.2/ambient-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "0c23793d4cd3710780f2972a78f111fa55e5d8e11c12b3a5f20372db4c310f73"
     end
   end
   license "UNLICENSED"
